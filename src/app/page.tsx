@@ -225,7 +225,8 @@ export default function HomePage() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-12 items-center mb-10">
             {/* Left: heading + feature cards */}
             <div>
-              <h2 className="text-3xl sm:text-4xl font-black text-white mt-2 mb-6">ทำไมต้องมาพรพาณิชย์</h2>
+              <h2 className="text-3xl sm:text-4xl font-black text-white mt-2 mb-1">บริษัท มาพร พาณิชย์ จำกัด</h2>
+              <p className="text-sm sm:text-base text-white/55 mb-6">ผู้เชี่ยวชาญธุรกิจยานยนต์ครบวงจร กว่า 40 ปี</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 {[
                   { badge: 'กว่า 40 ปี', title: 'ประสบการณ์ยาวนาน', text: 'ผู้เชี่ยวชาญในธุรกิจจำหน่ายรถยนต์ที่ได้รับความไว้วางใจกว่า 40 ปี' },
@@ -247,14 +248,20 @@ export default function HomePage() {
               </div>
             </div>
 
-            {/* Right: showroom photo */}
-            <div className="rounded-2xl overflow-hidden border border-white/10 shadow-[0_20px_50px_rgba(0,0,0,0.45)]">
-              {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img
-                src="/brand/maporn-lobby-illustrated.jpg"
-                alt="โชว์รูม Maporn Trading"
-                className="w-full aspect-[1024/586] lg:aspect-auto lg:h-full object-cover transition-transform duration-500 hover:scale-105"
-              />
+            {/* Right: Vision + Mission glassmorphism cards */}
+            <div className="flex flex-col gap-5">
+              <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.03] p-7 shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
+                <div className="absolute -top-8 -right-8 w-32 h-32 bg-brand-red/10 rounded-full blur-2xl pointer-events-none" />
+                <div className="w-10 h-10 mb-4 flex items-center justify-center rounded-lg bg-brand-red/15 text-brand-red text-base font-black">V</div>
+                <h3 className="text-lg font-bold text-white mb-2">วิสัยทัศน์</h3>
+                <p className="text-sm text-white/70 leading-relaxed">เป็นผู้นำด้านธุรกิจยานยนต์ที่ลูกค้าไว้วางใจ และเป็นตัวเลือกอันดับต้นในภูมิภาค</p>
+              </div>
+              <div className="relative overflow-hidden rounded-2xl border border-white/10 bg-gradient-to-br from-white/[0.07] to-white/[0.03] p-7 shadow-[0_10px_30px_rgba(0,0,0,0.3)]">
+                <div className="absolute -bottom-8 -left-8 w-32 h-32 bg-brand-red/10 rounded-full blur-2xl pointer-events-none" />
+                <div className="w-10 h-10 mb-4 flex items-center justify-center rounded-lg bg-brand-red/15 text-brand-red text-base font-black">M</div>
+                <h3 className="text-lg font-bold text-white mb-2">พันธกิจ</h3>
+                <p className="text-sm text-white/70 leading-relaxed">ให้บริการด้วยใจ มุ่งมั่นมอบประสบการณ์ที่ดีที่สุดแก่ลูกค้า ด้วยทีมงานมืออาชีพและสินค้าที่มีคุณภาพ</p>
+              </div>
             </div>
           </div>
 
