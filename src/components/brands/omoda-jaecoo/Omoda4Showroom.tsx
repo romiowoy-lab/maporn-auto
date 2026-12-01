@@ -1,10 +1,20 @@
 "use client";
 
+import Image from "next/image";
 import Link from "next/link";
 import { motion } from "framer-motion";
 
 const ACCENT = "#7C3AED";
 const ease = [0.16, 1, 0.3, 1] as const;
+
+// Only high-res shots (≥22 KB after WebP compression at 1200 px)
+const GALLERY = [
+  { src: "/brand/omoda-4/omoda4-hero.webp",        alt: "OMODA 4 EV — งาน Global Launch" },
+  { src: "/brand/omoda-4/omoda4-front.webp",       alt: "OMODA 4 EV — Global Preview Salon" },
+  { src: "/brand/omoda-4/omoda4-launch.webp",      alt: "OMODA 4 EV — Premiere Event" },
+  { src: "/brand/omoda-4/omoda4-rear-launch.webp", alt: "OMODA 4 EV — ไฟท้าย" },
+  { src: "/brand/omoda-4/omoda4-cockpit.webp",     alt: "ห้องโดยสาร OMODA 4 EV — Cockpit" },
+];
 
 export default function Omoda4Showroom() {
   return (
@@ -49,6 +59,47 @@ export default function Omoda4Showroom() {
             >
               ติดต่อโชว์รูม
             </Link>
+          </div>
+        </motion.div>
+      </section>
+
+      {/* Photo gallery */}
+      <section className="py-16 px-4">
+        <motion.div
+          initial={{ opacity: 0, y: 24 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true }}
+          transition={{ duration: 0.7, ease }}
+          className="max-w-6xl mx-auto"
+        >
+          {/* Hero image */}
+          <div className="relative w-full aspect-[16/7] rounded-2xl overflow-hidden mb-4">
+            <Image
+              src={GALLERY[0].src}
+              alt={GALLERY[0].alt}
+              fill
+              className="object-cover"
+              sizes="(max-width: 1280px) 100vw, 1280px"
+              priority
+            />
+          </div>
+
+          {/* 2-col row */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-4">
+            {GALLERY.slice(1, 3).map((img) => (
+              <div key={img.src} className="relative aspect-[16/9] rounded-xl overflow-hidden">
+                <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 640px) 100vw, 640px" />
+              </div>
+            ))}
+          </div>
+
+          {/* 2-col row */}
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            {GALLERY.slice(3).map((img) => (
+              <div key={img.src} className="relative aspect-[16/9] rounded-xl overflow-hidden">
+                <Image src={img.src} alt={img.alt} fill className="object-cover" sizes="(max-width: 640px) 100vw, 640px" />
+              </div>
+            ))}
           </div>
         </motion.div>
       </section>
