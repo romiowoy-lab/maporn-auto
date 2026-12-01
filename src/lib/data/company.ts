@@ -36,7 +36,7 @@ export const companyTimeline: { period: string; items: string[]; logo?: string }
   { period: "1988–ปัจจุบัน", items: ["ก่อตั้งตัวแทนจำหน่าย SUZUKI ศรีนครินทร์"], logo: "/brand/history/maporn-history-1988.webp" },
   { period: "2012–2021", items: ["ขยายสาขา SUZUKI เทพารักษ์"], logo: "/brand/history/maporn-history-2012.webp" },
   { period: "2017–2023", items: ["ขยายสาขา SUZUKI มีนบุรี"], logo: "/brand/history/maporn-history-2017.webp" },
-  { period: "2023–ปัจจุบัน", items: ["เปิด SUZYFIX"] },
+  { period: "2023–ปัจจุบัน", items: ["เปิด SUZYFIX", "เริ่มธุรกิจรถยนต์ไฟฟ้าเชิงพาณิชย์"] },
   { period: "2024–ปัจจุบัน", items: ["ขยายสาขา SUZUKI ระยอง"] },
   { period: "2024–ปัจจุบัน", items: ["เปิดตัวรถไฟฟ้าเชิงพาณิชย์ FARIZON"] },
   { period: "2025–ปัจจุบัน", items: ["ขยายธุรกิจ OMODA JAECOO ระยอง"], logo: "/brand/history/maporn-history-2025.webp" },
