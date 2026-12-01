@@ -11,6 +11,7 @@ import { j6tReev } from "@/lib/data/jaecoo-6t-reev";
 import { j5Ultra } from "@/lib/data/jaecoo-5-ev-ultra";
 import { formatTHB } from "@/lib/utils";
 import OmodaC5Showroom from "@/components/brands/omoda-jaecoo/OmodaC5Showroom";
+import Omoda4Showroom from "@/components/brands/omoda-jaecoo/Omoda4Showroom";
 import BrandShowroomBanner from "@/components/brands/BrandShowroomBanner";
 
 // OMODA and JAECOO are one paired dealership — one page, one switch. JAECOO first
@@ -18,7 +19,7 @@ import BrandShowroomBanner from "@/components/brands/BrandShowroomBanner";
 // Switching plays a full-screen brand "swipe" (sweeps in, swaps the page underneath, sweeps out).
 // JAECOO 6 and JAECOO 5 are families: their tab carries a second row to pick the sub-model.
 
-type View = "j5" | "j6" | "omoda";
+type View = "j5" | "j6" | "omoda" | "omoda4";
 
 const FAMILY: Partial<Record<View, { name: string; models: { data: JaecooEvData; label: string; note: string }[] }>> = {
   j6: {
@@ -59,6 +60,13 @@ const BRAND: Record<View, { label: string; short: string; logo: string; sweep: s
     logo: "/brand/logos/omoda.svg",
     sweep: "linear-gradient(120deg,#14101c 0%,#3a1a52 45%,#9b4bc4 100%)",
     glow: "#B36BDD",
+  },
+  omoda4: {
+    label: "OMODA 4 EV",
+    short: "O4 EV",
+    logo: "/brand/logos/omoda.svg",
+    sweep: "linear-gradient(120deg,#0d0a1a 0%,#1e0d38 45%,#7c3aed 100%)",
+    glow: "#7C3AED",
   },
 };
 
@@ -165,6 +173,8 @@ export default function OmodaJaecooShowroom() {
           <JaecooEvShowroom key={FAMILY.j5!.models[subIndex].data.id} data={FAMILY.j5!.models[subIndex].data} subNav />
         ) : view === "j6" ? (
           <JaecooEvShowroom key={FAMILY.j6!.models[subIndex].data.id} data={FAMILY.j6!.models[subIndex].data} subNav />
+        ) : view === "omoda4" ? (
+          <Omoda4Showroom />
         ) : (
           <OmodaC5Showroom />
         )}

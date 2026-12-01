@@ -1,13 +1,13 @@
 [
   {
     "route": "/brands/[slug]",
-    "firstLoadUncompressedJsBytes": 1306268,
+    "firstLoadUncompressedJsBytes": 1309799,
     "firstLoadChunkPaths": [
       ".next\\static\\chunks\\1h2vhw-5czf0y.js",
       ".next\\static\\chunks\\17zzrzbzhixm2.js",
       ".next\\static\\chunks\\33kru_u00pjik.js",
       ".next\\static\\chunks\\3q5qyy59sui7-.js",
-      ".next\\static\\chunks\\1ps-siri_v8te.js",
+      ".next\\static\\chunks\\010vg75nqurxj.js",
       ".next\\static\\chunks\\2ea28fooiouk3.js",
       ".next\\static\\chunks\\3h5l9zi18mmlm.js",
       ".next\\static\\chunks\\05of5mr542t3e.js",
